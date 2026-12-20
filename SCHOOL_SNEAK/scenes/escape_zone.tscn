@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dh654wr0thja1"]
+
+[ext_resource type="Script" uid="uid://bagylgrd76vi5" path="res://scripts/escape_zone.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="Rect_zone"]
+size = Vector2(150, 88)
+
+[node name="EscapeZone" type="Area2D" unique_id=1351118862]
+z_index = -9
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2143549082]
+position = Vector2(75, 44)
+shape = SubResource("Rect_zone")

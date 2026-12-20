@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://b6bwytlen5kk7"]
+
+[ext_resource type="Texture2D" uid="uid://du0eoygi1t24m" path="res://assets/sprites/player/caught_0.png" id="player_caught_0"]
+[ext_resource type="Texture2D" uid="uid://dt6bojy6iqaxs" path="res://assets/sprites/player/caught_1.png" id="player_caught_1"]
+[ext_resource type="Texture2D" uid="uid://l3g7lka18wus" path="res://assets/sprites/player/idle_0.png" id="player_idle_0"]
+[ext_resource type="Texture2D" uid="uid://cl7x7l52yoccf" path="res://assets/sprites/player/idle_1.png" id="player_idle_1"]
+[ext_resource type="Texture2D" uid="uid://clr8js3h2bie1" path="res://assets/sprites/player/idle_2.png" id="player_idle_2"]
+[ext_resource type="Texture2D" uid="uid://djglodg51slp1" path="res://assets/sprites/player/idle_3.png" id="player_idle_3"]
+[ext_resource type="Texture2D" uid="uid://heobbycvxuid" path="res://assets/sprites/player/sneak_0.png" id="player_sneak_0"]
+[ext_resource type="Texture2D" uid="uid://v661jinds2aq" path="res://assets/sprites/player/sneak_1.png" id="player_sneak_1"]
+[ext_resource type="Texture2D" uid="uid://b1kiv08g6ili2" path="res://assets/sprites/player/sneak_2.png" id="player_sneak_2"]
+[ext_resource type="Texture2D" uid="uid://c7at8yd0gbs3g" path="res://assets/sprites/player/sneak_3.png" id="player_sneak_3"]
+[ext_resource type="Texture2D" uid="uid://b2tyw328suvpa" path="res://assets/sprites/player/walk_0.png" id="player_walk_0"]
+[ext_resource type="Texture2D" uid="uid://fisb5kc3feqt" path="res://assets/sprites/player/walk_1.png" id="player_walk_1"]
+[ext_resource type="Texture2D" uid="uid://dy7r6gknbo24v" path="res://assets/sprites/player/walk_2.png" id="player_walk_2"]
+[ext_resource type="Texture2D" uid="uid://bsndrlxme1tq7" path="res://assets/sprites/player/walk_3.png" id="player_walk_3"]
+[ext_resource type="Texture2D" uid="uid://im8s1wb3lv5q" path="res://assets/sprites/player/walk_4.png" id="player_walk_4"]
+[ext_resource type="Texture2D" uid="uid://ctmoakukwiawt" path="res://assets/sprites/player/walk_5.png" id="player_walk_5"]
+[ext_resource type="Texture2D" uid="uid://ce0xxlidvuxea" path="res://assets/sprites/player/win_0.png" id="player_win_0"]
+[ext_resource type="Script" uid="uid://ws86h2vq60fk" path="res://scripts/player.gd" id="script"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_player"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("player_caught_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_caught_1")
+}],
+"loop": 0,
+"name": &"caught",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("player_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_idle_3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("player_sneak_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_sneak_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_sneak_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_sneak_3")
+}],
+"loop": 1,
+"name": &"sneak",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("player_walk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_walk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_walk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_walk_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_walk_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("player_walk_5")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("player_win_0")
+}],
+"loop": 0,
+"name": &"win",
+"speed": 1.0
+}]
+
+[sub_resource type="CircleShape2D" id="Circle_player"]
+radius = 7.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1728971012]
+collision_layer = 2
+collision_mask = 9
+motion_mode = 1
+script = ExtResource("script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1664965484]
+sprite_frames = SubResource("SpriteFrames_player")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -25)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=166625624]
+position = Vector2(0, -7)
+shape = SubResource("Circle_player")

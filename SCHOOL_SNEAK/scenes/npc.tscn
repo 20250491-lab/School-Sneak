@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bbaolx6bdvvg3"]
+
+[ext_resource type="Texture2D" uid="uid://cdolgceom1nnd" path="res://assets/sprites/npc1/idle_0.png" id="npc1_idle_0"]
+[ext_resource type="Texture2D" uid="uid://cn3tonf0lt1bl" path="res://assets/sprites/npc1/idle_1.png" id="npc1_idle_1"]
+[ext_resource type="Texture2D" uid="uid://cxf3vk02yyngn" path="res://assets/sprites/npc1/idle_2.png" id="npc1_idle_2"]
+[ext_resource type="Texture2D" uid="uid://bqyber5jic7vv" path="res://assets/sprites/npc1/idle_3.png" id="npc1_idle_3"]
+[ext_resource type="Script" uid="uid://cbp1oa5uxwckl" path="res://scripts/npc.gd" id="script"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_npc1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("npc1_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("npc1_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("npc1_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("npc1_idle_3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[sub_resource type="CircleShape2D" id="Circle_npc"]
+radius = 7.0
+
+[node name="NPC" type="StaticBody2D" unique_id=733675136 groups=["npcs"]]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("script")
+display_name = "Kenji"
+lines = PackedStringArray("Psst! The teacher checks the library right after the lobby.", "Hold SHIFT to sneak. He barely notices you, and you make no noise.", "If he spots you, break line of sight and hide in a classroom.")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=830254008]
+sprite_frames = SubResource("SpriteFrames_npc1")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -24.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=764275257]
+position = Vector2(0, -7)
+shape = SubResource("Circle_npc")

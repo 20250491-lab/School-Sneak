@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://bdbjfj3o4oav7"]
+
+[ext_resource type="Script" uid="uid://j66glgaayylp" path="res://scripts/villain.gd" id="script"]
+[ext_resource type="Texture2D" uid="uid://ri7274v02se2" path="res://assets/sprites/villain/grab_0.png" id="villain_grab_0"]
+[ext_resource type="Texture2D" uid="uid://brjpvpbj75j4j" path="res://assets/sprites/villain/grab_1.png" id="villain_grab_1"]
+[ext_resource type="Texture2D" uid="uid://cbexm45u4prm6" path="res://assets/sprites/villain/grab_2.png" id="villain_grab_2"]
+[ext_resource type="Texture2D" uid="uid://byecw3w6vgsue" path="res://assets/sprites/villain/grab_3.png" id="villain_grab_3"]
+[ext_resource type="Texture2D" uid="uid://cvn4dnc7in1sl" path="res://assets/sprites/villain/idle_0.png" id="villain_idle_0"]
+[ext_resource type="Texture2D" uid="uid://doc4lj303i2f8" path="res://assets/sprites/villain/idle_1.png" id="villain_idle_1"]
+[ext_resource type="Texture2D" uid="uid://ctpbwag6tbt24" path="res://assets/sprites/villain/idle_2.png" id="villain_idle_2"]
+[ext_resource type="Texture2D" uid="uid://epyhh4ew72bd" path="res://assets/sprites/villain/idle_3.png" id="villain_idle_3"]
+[ext_resource type="Texture2D" uid="uid://ia3hyjhlguj6" path="res://assets/sprites/villain/run_0.png" id="villain_run_0"]
+[ext_resource type="Texture2D" uid="uid://ck4tvpxe4ew3i" path="res://assets/sprites/villain/run_1.png" id="villain_run_1"]
+[ext_resource type="Texture2D" uid="uid://cmb74dx87gikt" path="res://assets/sprites/villain/run_2.png" id="villain_run_2"]
+[ext_resource type="Texture2D" uid="uid://b1mmlhjn87p6a" path="res://assets/sprites/villain/run_3.png" id="villain_run_3"]
+[ext_resource type="Texture2D" uid="uid://fwqbpbfr4a8k" path="res://assets/sprites/villain/scold_0.png" id="villain_scold_0"]
+[ext_resource type="Texture2D" uid="uid://befxf3ggyu7sm" path="res://assets/sprites/villain/scold_1.png" id="villain_scold_1"]
+[ext_resource type="Texture2D" uid="uid://ddjjrcc0gm8qa" path="res://assets/sprites/villain/scold_2.png" id="villain_scold_2"]
+[ext_resource type="Texture2D" uid="uid://ogess7e3pjnh" path="res://assets/sprites/villain/scold_3.png" id="villain_scold_3"]
+[ext_resource type="Texture2D" uid="uid://3jmj1vclsqda" path="res://assets/sprites/villain/walk_down_0.png" id="villain_walk_down_0"]
+[ext_resource type="Texture2D" uid="uid://c0orf3xfmlqj1" path="res://assets/sprites/villain/walk_down_1.png" id="villain_walk_down_1"]
+[ext_resource type="Texture2D" uid="uid://cb87obpwef4rx" path="res://assets/sprites/villain/walk_down_2.png" id="villain_walk_down_2"]
+[ext_resource type="Texture2D" uid="uid://1qphxet7ay7o" path="res://assets/sprites/villain/walk_down_3.png" id="villain_walk_down_3"]
+[ext_resource type="Texture2D" uid="uid://dck1lh0ykdyuu" path="res://assets/sprites/villain/walk_left_0.png" id="villain_walk_left_0"]
+[ext_resource type="Texture2D" uid="uid://dugae1v4mpifi" path="res://assets/sprites/villain/walk_left_1.png" id="villain_walk_left_1"]
+[ext_resource type="Texture2D" uid="uid://cu5auy0wuonow" path="res://assets/sprites/villain/walk_left_2.png" id="villain_walk_left_2"]
+[ext_resource type="Texture2D" uid="uid://c3auqkt0kcd1g" path="res://assets/sprites/villain/walk_left_3.png" id="villain_walk_left_3"]
+[ext_resource type="Texture2D" uid="uid://b1dja3f8dkl7w" path="res://assets/sprites/villain/walk_right_0.png" id="villain_walk_right_0"]
+[ext_resource type="Texture2D" uid="uid://4pu2ogm70nof" path="res://assets/sprites/villain/walk_right_1.png" id="villain_walk_right_1"]
+[ext_resource type="Texture2D" uid="uid://cn2a8aeh8gpj0" path="res://assets/sprites/villain/walk_right_2.png" id="villain_walk_right_2"]
+[ext_resource type="Texture2D" uid="uid://cdgcbce0caiic" path="res://assets/sprites/villain/walk_right_3.png" id="villain_walk_right_3"]
+[ext_resource type="Texture2D" uid="uid://cjp0d7lri1fxf" path="res://assets/sprites/villain/walk_up_0.png" id="villain_walk_up_0"]
+[ext_resource type="Texture2D" uid="uid://dfilx21c4fl2d" path="res://assets/sprites/villain/walk_up_1.png" id="villain_walk_up_1"]
+[ext_resource type="Texture2D" uid="uid://wcaxegh8epxi" path="res://assets/sprites/villain/walk_up_2.png" id="villain_walk_up_2"]
+[ext_resource type="Texture2D" uid="uid://g7rtyjw3p5dd" path="res://assets/sprites/villain/walk_up_3.png" id="villain_walk_up_3"]
+
+[sub_resource type="CircleShape2D" id="Circle_body"]
+radius = 7.5
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_villain"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_grab_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_grab_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_grab_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_grab_3")
+}],
+"loop": 1,
+"name": &"grab",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_idle_3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_run_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_run_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_run_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_run_3")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_scold_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_scold_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_scold_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_scold_3")
+}],
+"loop": 1,
+"name": &"scold",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_walk_down_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_down_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_down_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_down_3")
+}],
+"loop": 1,
+"name": &"walk_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_walk_left_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_left_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_left_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_left_3")
+}],
+"loop": 1,
+"name": &"walk_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_walk_right_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_right_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_right_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_right_3")
+}],
+"loop": 1,
+"name": &"walk_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("villain_walk_up_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_up_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_up_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("villain_walk_up_3")
+}],
+"loop": 1,
+"name": &"walk_up",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="Circle_detect"]
+radius = 245.0
+
+[node name="Villain" type="CharacterBody2D" unique_id=983177678]
+collision_layer = 4
+motion_mode = 1
+script = ExtResource("script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2006852418]
+position = Vector2(0, -7)
+shape = SubResource("Circle_body")
+
+[node name="VisionIndicator" type="Node2D" parent="." unique_id=2003474799]
+z_index = -1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=442163825]
+sprite_frames = SubResource("SpriteFrames_villain")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -25.5)
+
+[node name="Marker" type="Label" parent="." unique_id=1587389874]
+offset_left = -8.0
+offset_top = -87.0
+offset_right = 12.0
+offset_bottom = -47.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 26
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=1042567322]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=2009146106]
+position = Vector2(0, -7)
+shape = SubResource("Circle_detect")

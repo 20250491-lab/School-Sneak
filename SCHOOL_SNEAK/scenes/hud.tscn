@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://bf4e1d3mxs6rd"]
+
+[node name="HUD" type="CanvasLayer" unique_id=770902731]
+
+[node name="ChaseTint" type="ColorRect" parent="." unique_id=265530990]
+visible = false
+offset_right = 1247.0
+offset_bottom = 800.0
+mouse_filter = 2
+color = Color(1, 0, 0, 0.1)
+
+[node name="PagesLabel" type="Label" parent="." unique_id=870449992]
+offset_left = 18.0
+offset_top = 8.0
+offset_right = 578.0
+offset_bottom = 46.4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 24
+text = "Homework pages: 0 / 4"
+
+[node name="TimeLabel" type="Label" parent="." unique_id=536430642]
+offset_left = 18.0
+offset_top = 38.0
+offset_right = 578.0
+offset_bottom = 66.8
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+text = "Time: 0:00"
+
+[node name="ObjectiveLabel" type="Label" parent="." unique_id=1492626848]
+offset_left = 18.0
+offset_top = 64.0
+offset_right = 578.0
+offset_bottom = 89.6
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "Find the homework pages hidden around the school."
+
+[node name="SuspicionTitle" type="Label" parent="." unique_id=1183947208]
+offset_top = 6.0
+offset_right = 1247.0
+offset_bottom = 28.4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 14
+text = "SUSPICION"
+horizontal_alignment = 1
+
+[node name="SuspicionBar" type="ProgressBar" parent="." unique_id=313110315]
+offset_left = 473.0
+offset_top = 28.0
+offset_right = 773.0
+offset_bottom = 44.0
+max_value = 1.0
+show_percentage = false
+
+[node name="ToastLabel" type="Label" parent="." unique_id=196015090]
+offset_top = 90.0
+offset_right = 1247.0
+offset_bottom = 128.4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="HintLabel" type="Label" parent="." unique_id=65409053]
+offset_top = 690.0
+offset_right = 1247.0
+offset_bottom = 722.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+
+[node name="SpeechPanel" type="ColorRect" parent="." unique_id=1069656944]
+visible = false
+offset_left = 200.0
+offset_top = 722.0
+offset_right = 1047.0
+offset_bottom = 778.0
+color = Color(0.05, 0.06, 0.12, 0.88)
+
+[node name="SpeechLabel" type="Label" parent="SpeechPanel" unique_id=172415123]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 8.0
+offset_right = 833.0
+offset_bottom = 48.0
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="ControlsLabel" type="Label" parent="." unique_id=857571850]
+offset_left = 18.0
+offset_top = 774.0
+offset_right = 578.0
+offset_bottom = 794.8
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 13
+text = "WASD / Arrows: move   |   Hold SHIFT: sneak   |   E: talk   |   F1: debug view   |   R: restart"
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=415173499]
+visible = false
+offset_right = 1247.0
+offset_bottom = 800.0
+color = Color(0, 0, 0, 0.74)
+
+[node name="OverlayLabel" type="Label" parent="Overlay" unique_id=321165132]
+layout_mode = 0
+offset_right = 1247.0
+offset_bottom = 800.0
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3

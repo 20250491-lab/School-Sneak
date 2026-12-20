@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dp2b4ff2qksam"]
+
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="base"]
+[ext_resource type="Texture2D" uid="uid://cc7sr06cnigmk" path="res://assets/sprites/npc2/idle_0.png" id="npc2_idle_0"]
+[ext_resource type="Texture2D" uid="uid://dhincvnnhufrg" path="res://assets/sprites/npc2/idle_1.png" id="npc2_idle_1"]
+[ext_resource type="Texture2D" uid="uid://bin07l7xkuakc" path="res://assets/sprites/npc2/idle_2.png" id="npc2_idle_2"]
+[ext_resource type="Texture2D" uid="uid://cehb4tsa5kuwo" path="res://assets/sprites/npc2/idle_3.png" id="npc2_idle_3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_npc2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("npc2_idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("npc2_idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("npc2_idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("npc2_idle_3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[node name="NPC2" unique_id=1928847086 instance=ExtResource("base")]
+display_name = "Mika"
+lines = PackedStringArray("I dropped a page in here... grab it before he comes back.", "The gym door is narrow. Wait until he walks away from it.", "That yellow cone? That\'s what he can see. Stay out of it!")
+
+[node name="AnimatedSprite2D" parent="." index="0"]
+sprite_frames = SubResource("SpriteFrames_npc2")
+offset = Vector2(0, -24)
